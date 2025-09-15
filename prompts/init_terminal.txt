@@ -1,0 +1,4 @@
+=================================================
+     Welcome to the Gemini Boilerplate CLI
+=================================================
+Enter your prompt below to start interacting.
